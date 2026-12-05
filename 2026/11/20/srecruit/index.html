@@ -26,7 +26,7 @@
 <meta property="og:image" content="https://raw.githubusercontent.com/Haiaka-fr/Haiaka-fr.github.io/refs/heads/main/post_images/interview_niu/cover.webp">
 <meta property="og:image" content="https://raw.githubusercontent.com/Haiaka-fr/Haiaka-fr.github.io/refs/heads/main/post_images/interview_ntou/cover.webp">
 <meta property="article:published_time" content="2026-11-19T16:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-04T15:05:12.034Z">
+<meta property="article:modified_time" content="2026-12-05T12:21:20.654Z">
 <meta property="article:author" content="Haiaka">
 <meta property="article:tag" content="大學">
 <meta name="twitter:card" content="summary">
@@ -233,7 +233,7 @@
       <div class="article-date">
   <span class="article-date-link icon-calendar" data-aos="zoom-in">
     <time datetime="2026-11-19T16:00:00.000Z" itemprop="datePublished">2026-11-20</time>
-    <time style="display: none;" id="post-update-time">2026-12-04</time>
+    <time style="display: none;" id="post-update-time">2026-12-05</time>
   </span>
 </div>
 
@@ -242,7 +242,11 @@
     <div class="hr-line"></div>
     
     <div class="e-content article-entry" itemprop="articleBody">
-        <!-- 資料刪減過 -->
+        <blockquote class="warning custom-block"><p class="custom-block-title">WARNING</p>
+<p>現在正在特選期，請等待我把後續整理完~<br />
+大約落在12月底~1月。</p>
+</blockquote>
+<!-- 資料刪減過 -->
 <h2 id="申請大學結果"><a class="markdownIt-Anchor" href="#申請大學結果"></a> 申請大學&amp;結果</h2>
 <h3 id="結果統整"><a class="markdownIt-Anchor" href="#結果統整"></a> 結果統整</h3>
 <table>
@@ -262,9 +266,9 @@
 <td style="text-align:left">臺灣師範大學</td>
 <td style="text-align:center">資訊工程學系</td>
 <td style="text-align:center">61</td>
+<td style="text-align:center">❌(82.58)</td>
 <td style="text-align:center">❌</td>
-<td style="text-align:center">❌</td>
-<td style="text-align:center">不錄取</td>
+<td style="text-align:center">為達複試標準</td>
 <td style="text-align:right">?</td>
 </tr>
 <tr>
@@ -273,7 +277,7 @@
 <td style="text-align:center">61</td>
 <td style="text-align:center">❌</td>
 <td style="text-align:center">❌</td>
-<td style="text-align:center">不錄取</td>
+<td style="text-align:center">為達複試標準</td>
 <td style="text-align:right">?</td>
 </tr>
 <tr>
@@ -281,7 +285,7 @@
 <td style="text-align:center">資訊工程學系</td>
 <td style="text-align:center">82</td>
 <td style="text-align:center">✅</td>
-<td style="text-align:center">82.33/100</td>
+<td style="text-align:center">82.3</td>
 <td style="text-align:center">?</td>
 <td style="text-align:right">?</td>
 </tr>
@@ -337,98 +341,174 @@
       body {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
         background: transparent;
+        min-height: 100vh;
         display: flex;
         justify-content: center;
         align-items: center;
-        min-height: 100vh;
-        padding: 16px;
+        overflow: hidden;
         color: #111827;
       }
-      .card {
-        width: 100%;
-        max-width: 420px;
-        background: #ffffff;
-        border: 1px solid #e5e7eb;
-        border-radius: 16px;
-        padding: 24px;
-        box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.06);
-      }
-      .label {
-        font-size: 13px;
-        font-weight: 600;
-        color: #6b7280;
-        letter-spacing: 0.04em;
-      }
-      .total {
-        margin-top: 6px;
-        font-size: 38px;
-        font-weight: 800;
-        font-variant-numeric: tabular-nums;
-        color: #0f172a;
-        transition: transform 0.2s ease, color 0.2s ease;
-      }
-      .total.bump {
-        transform: scale(1.04);
-        color: #2563eb;
-      }
-      .list {
-        margin-top: 20px;
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-      }
-      .row {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 10px 12px;
-        border-radius: 10px;
-        background: #f9fafb;
-        opacity: 0.35;
-        transform: translateY(4px);
-        transition: all 0.25s ease;
-        font-size: 14px;
-      }
-      .row.active {
-        opacity: 1;
-        transform: translateY(0);
-        background: #eff6ff;
-        border-left: 3px solid #2563eb;
-      }
-      .row.done {
-        opacity: 1;
-        transform: translateY(0);
-        background: #f9fafb;
-      }
-      .amount {
-        font-weight: 600;
-        font-variant-numeric: tabular-nums;
-      }
-      .btn {
-        margin-top: 18px;
-        width: 100%;
-        padding: 10px 14px;
-        border: none;
-        border-radius: 10px;
-        background: #111827;
-        color: #fff;
-        font-size: 14px;
-        font-weight: 600;
-        cursor: pointer;
-      }
-      .btn:hover { background: #1f2937; }
-    </style>
+<pre><code>  .orbit-scene &#123;
+    position: relative;
+    width: 100%;
+    max-width: 820px;
+    height: 540px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  &#125;
+
+  /* 正中央總金額 */
+  .center-hub &#123;
+    position: relative;
+    z-index: 20;
+    width: 176px;
+    padding: 22px 14px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    border: 1.5px solid #dbeafe;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    box-shadow:
+      0 20px 40px -12px rgba(37, 99, 235, 0.22),
+      0 4px 12px rgba(15, 23, 42, 0.06);
+    transition: transform 0.18s ease, box-shadow 0.2s ease;
+  &#125;
+
+  .center-hub:hover &#123;
+    transform: scale(1.03);
+    box-shadow:
+      0 24px 44px -12px rgba(37, 99, 235, 0.28),
+      0 6px 14px rgba(15, 23, 42, 0.08);
+  &#125;
+
+  .label &#123;
+    font-size: 11px;
+    font-weight: 800;
+    color: #2563eb;
+    letter-spacing: 0.12em;
+  &#125;
+
+  .total &#123;
+    margin-top: 4px;
+    font-size: 34px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    color: #0f172a;
+    transition: transform 0.2s ease, color 0.2s ease;
+  &#125;
+
+  .total.bump &#123;
+    transform: scale(1.1);
+    color: #2563eb;
+  &#125;
+
+  /* 圍繞旋轉的單獨漂浮卡 */
+  .orbit-card &#123;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    z-index: 10;
+    opacity: 0.42;
+    transition: opacity 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  &#125;
+
+  .card-inner &#123;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 13px;
+    padding: 8px 12px;
+    min-width: 126px;
+    max-width: 175px;
+    box-shadow: 0 10px 22px -6px rgba(15, 23, 42, 0.12);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    cursor: default;
+    transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+  &#125;
+
+  .orbit-card.done &#123;
+    opacity: 1;
+  &#125;
+
+  .orbit-card.active &#123;
+    opacity: 1;
+    z-index: 30;
+  &#125;
+
+  .orbit-card.active .card-inner &#123;
+    background: #eff6ff;
+    border-color: #2563eb;
+    transform: scale(1.1);
+    box-shadow: 0 14px 28px -6px rgba(37, 99, 235, 0.32);
+  &#125;
+
+  .orbit-card:hover &#123;
+    opacity: 1;
+    z-index: 35;
+  &#125;
+
+  .orbit-card:hover .card-inner &#123;
+    border-color: #93c5fd;
+    transform: scale(1.06);
+  &#125;
+
+  .item-name &#123;
+    font-size: 12px;
+    font-weight: 600;
+    color: #1f2937;
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  &#125;
+
+  .amount &#123;
+    font-size: 13px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    color: #2563eb;
+  &#125;
+
+  @media (max-width: 680px) &#123;
+    .orbit-scene &#123;
+      height: 460px;
+    &#125;
+    .card-inner &#123;
+      padding: 6px 9px;
+      min-width: 96px;
+      max-width: 122px;
+      border-radius: 10px;
+    &#125;
+    .item-name &#123;
+      font-size: 10.5px;
+    &#125;
+    .amount &#123;
+      font-size: 11.5px;
+    &#125;
+    .center-hub &#123;
+      width: 136px;
+      padding: 16px 10px;
+      border-radius: 18px;
+    &#125;
+    .total &#123;
+      font-size: 26px;
+    &#125;
+  &#125;
+&lt;/style&gt;
+</code></pre>
   </head>
   <body>
-    <div class="card">
-      <div class="label">總金額</div>
-      <div class="total" id="total">$0</div>
-<pre><code>  &lt;div class=&quot;list&quot; id=&quot;list&quot;&gt;&lt;/div&gt;
-
-  &lt;button class=&quot;btn&quot; id=&quot;replayBtn&quot; type=&quot;button&quot;&gt;再算一次 💸&lt;/button&gt;
-&lt;/div&gt;
-
-&lt;script&gt;
+    <div class="orbit-scene" id="scene">
+      <div class="center-hub" id="centerHub" title="點擊重新計算總金額">
+        <div class="label">TOTAL</div>
+        <div class="total" id="total">$0</div>
+      </div>
+    </div>
+<pre><code>&lt;script&gt;
   const items = [
     &#123; name: &quot;政治大學&quot;, amount: 800 &#125;,
     &#123; name: &quot;臺灣師範大學&quot;, amount: 1000 &#125;,
@@ -442,23 +522,65 @@
     &#123; name: &quot;通勤費用 2&quot;, amount: 500 &#125;,
   ];
 
+  const scene = document.getElementById(&quot;scene&quot;);
   const totalEl = document.getElementById(&quot;total&quot;);
-  const listEl = document.getElementById(&quot;list&quot;);
-  const replayBtn = document.getElementById(&quot;replayBtn&quot;);
+  const centerHub = document.getElementById(&quot;centerHub&quot;);
 
   const formatMoney = (num) =&gt;
     &quot;$&quot; + Math.round(num).toLocaleString(&quot;en-US&quot;);
 
-  function renderList() &#123;
-    listEl.innerHTML = items
-      .map(
-        (item, i) =&gt; `
-        &lt;div class=&quot;row&quot; id=&quot;row-$&#123;i&#125;&quot;&gt;
-          &lt;span&gt;$&#123;item.name&#125;&lt;/span&gt;
+  const cardEls = [];
+  let baseAngle = 0;
+  let paused = false;
+
+  function createOrbitCards() &#123;
+    cardEls.forEach((el) =&gt; el.remove());
+    cardEls.length = 0;
+
+    items.forEach((item) =&gt; &#123;
+      const card = document.createElement(&quot;div&quot;);
+      card.className = &quot;orbit-card&quot;;
+      card.title = `$&#123;item.name&#125;：$&#123;formatMoney(item.amount)&#125;`;
+      card.innerHTML = `
+        &lt;div class=&quot;card-inner&quot;&gt;
+          &lt;span class=&quot;item-name&quot;&gt;$&#123;item.name&#125;&lt;/span&gt;
           &lt;span class=&quot;amount&quot;&gt;$&#123;formatMoney(item.amount)&#125;&lt;/span&gt;
-        &lt;/div&gt;`
-      )
-      .join(&quot;&quot;);
+        &lt;/div&gt;
+      `;
+      card.addEventListener(&quot;mouseenter&quot;, () =&gt; &#123; paused = true; &#125;);
+      card.addEventListener(&quot;mouseleave&quot;, () =&gt; &#123; paused = false; &#125;);
+      scene.appendChild(card);
+      cardEls.push(card);
+    &#125;);
+  &#125;
+
+  function updateOrbitPositions() &#123;
+    const isMobile = window.innerWidth &lt;= 680;
+    const rx = isMobile ? 150 : 285;
+    const ry = isMobile ? 150 : 175;
+    const step = (Math.PI * 2) / items.length;
+
+    cardEls.forEach((card, i) =&gt; &#123;
+      const theta = baseAngle + i * step;
+      const x = Math.cos(theta) * rx;
+      const y = Math.sin(theta) * ry;
+      const depthZ = Math.round(15 + Math.sin(theta) * 8);
+      if (!card.classList.contains(&quot;active&quot;) &amp;&amp; !card.matches(&quot;:hover&quot;)) &#123;
+        card.style.zIndex = depthZ;
+      &#125;
+      card.style.transform = `translate(calc(-50% + $&#123;x.toFixed(1)&#125;px), calc(-50% + $&#123;y.toFixed(1)&#125;px))`;
+    &#125;);
+  &#125;
+
+  let lastTime = performance.now();
+  function orbitLoop(now) &#123;
+    const dt = (now - lastTime) / 1000;
+    lastTime = now;
+    if (!paused) &#123;
+      baseAngle += dt * 0.35;
+    &#125;
+    updateOrbitPositions();
+    requestAnimationFrame(orbitLoop);
   &#125;
 
   function animateValue(start, end, duration, onUpdate) &#123;
@@ -483,41 +605,43 @@
 
   async function runAnimation() &#123;
     const currentRun = ++runId;
-    renderList();
+    cardEls.forEach((c) =&gt; c.classList.remove(&quot;active&quot;, &quot;done&quot;));
     let runningTotal = 0;
     totalEl.textContent = formatMoney(0);
 
     for (let i = 0; i &lt; items.length; i++) &#123;
       if (currentRun !== runId) return;
-      const row = document.getElementById(`row-$&#123;i&#125;`);
-      row.classList.add(&quot;active&quot;);
+      const card = cardEls[i];
+      card.classList.add(&quot;active&quot;);
 
       const nextTotal = runningTotal + items[i].amount;
       totalEl.classList.add(&quot;bump&quot;);
 
-      await animateValue(runningTotal, nextTotal, 450, (val) =&gt; &#123;
+      await animateValue(runningTotal, nextTotal, 420, (val) =&gt; &#123;
         if (currentRun === runId) &#123;
           totalEl.textContent = formatMoney(val);
         &#125;
       &#125;);
 
       totalEl.classList.remove(&quot;bump&quot;);
-      row.classList.remove(&quot;active&quot;);
-      row.classList.add(&quot;done&quot;);
+      card.classList.remove(&quot;active&quot;);
+      card.classList.add(&quot;done&quot;);
       runningTotal = nextTotal;
 
-      await new Promise((r) =&gt; setTimeout(r, 150));
+      await new Promise((r) =&gt; setTimeout(r, 140));
     &#125;
   &#125;
 
-  replayBtn.addEventListener(&quot;click&quot;, runAnimation);
+  createOrbitCards();
+  requestAnimationFrame(orbitLoop);
+  centerHub.addEventListener(&quot;click&quot;, runAnimation);
   runAnimation();
 &lt;/script&gt;
 </code></pre>
   </body>
   </html>
   '
-  style="width: 100%; height: 420px; border: none;"
+  style="width: 100%; height: 550px; border: none;"
 ></iframe>
 <!--
 ## 備審資料
@@ -634,10 +758,10 @@ no content yet
       </div>
       <div>
         <span class="icon-brush"></span>
-        7.8k
+        7.9k
         &nbsp;|&nbsp;
         <span class="icon-coffee"></span>
-        00:36
+        00:37
       </div>
       <div>
         <span class="icon-eye"></span>
@@ -797,9 +921,9 @@ no content yet
           url: "https://haiaka-fr.github.io/2026/11/20/srecruit/",
           excerpt: "",
           description: "特殊選才經歷",
-          stripContent: "  申請大學&amp;amp;結果  結果統整    大學 科系 報名人數 一階 二階 篩選結果 備取人數     臺灣師範大學 資訊工程學系 61 ❌ ❌ 不錄取 ?   中山大學 資訊工程學系 61 ❌ ❌ 不錄取 ?   高雄大學 資訊工程學系 82 ✅ 82.33/100 ? ?   宜蘭大學 資訊工程學系 28 ✅ ? ? ?   海洋大學 資訊工程學系 42 ✅ ? ? ?   臺北市立大學 資訊工程學系(116更名) 44 無面試 ? ? ?   政治大學 資訊工程學系(116更名) 57",
+          stripContent: "WARNING 現在正在特選期，請等待我把後續整理完~ 大約落在12月底~1月。    申請大學&amp;amp;結果  結果統整    大學 科系 報名人數 一階 二階 篩選結果 備取人數     臺灣師範大學 資訊工程學系 61 ❌(82.58) ❌ 為達複試標準 ?   中山大學 資訊工程學系 61 ❌ ❌ 為達複試標準 ?   高雄大學 資訊工程學系 82 ✅ 82.3 ? ?   宜蘭大學 資訊工程學系 28 ✅ ? ? ?   海洋大學 資訊工程學系 42 ✅ ? ? ?   臺北市立大學 ",
           date: "Fri Nov 20 2026 00:00:00 GMT+0800",
-          updated: "Fri Dec 04 2026 23:05:12 GMT+0800",
+          updated: "Sat Dec 05 2026 20:21:20 GMT+0800",
           cover: "https://raw.githubusercontent.com/Haiaka-fr/Haiaka-fr.github.io/refs/heads/main/post_images/srecruit/cover_1.webp",
         };
       </script>
